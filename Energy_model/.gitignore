@@ -1,0 +1,20 @@
+
+# Entornos virtuales de Python
+**/.venv/
+**/venv/
+
+# Dependencias del frontend
+**/node_modules/
+
+# Archivos temporales
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+*.log
+
+# Variables de entorno
+.env
+.env.*
+
+# Dataset original demasiado grande
+**/HomeC.csv
